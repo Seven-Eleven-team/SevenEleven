@@ -69,7 +69,7 @@ docs/            패키지·프론트엔드·정적 리소스 구조 문서
 | 윤혁재 | [YOONHyukjae](https://github.com/YOONHyukjae) | UI/UX 디자인 |
 | 정진우 | [balgeom](https://github.com/balgeom) | 백엔드 |
 | 김하영 | [happang0815](https://github.com/happang0815) | 문서 관리 |
-| 유다연 | [20222267-stack](https://github.com/20222267-stack) | 오락부장 |
+| 유다연 | [20222267-stack](https://github.com/20222267-stack) | QA |
 
 ## 관련 문서
 
