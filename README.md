@@ -67,9 +67,9 @@ docs/            패키지·프론트엔드·정적 리소스 구조 문서
 | 이은아 | [euna0428](https://github.com/euna0428) | 프로젝트 매니저(PM), 프론트엔드, 발표 |
 | 최시현 | [choisihyeon](https://github.com/choisihyeon) | Git 관리 |
 | 윤혁재 | [YOONHyukjae](https://github.com/YOONHyukjae) | UI/UX 디자인 |
-| 정진우 | [balgeom](https://github.com/balgeom) | 백엔드 |
+| 정진우 | [balgeom](https://github.com/balgeom) | 백엔드 총괄 |
 | 김하영 | [happang0815](https://github.com/happang0815) | 문서 관리 |
-| 유다연 | [20222267-stack](https://github.com/20222267-stack) | QA |
+| 유다연 | [20222267-stack](https://github.com/20222267-stack) | 백엔드, 테스트 엔지니어 |
 
 ## 관련 문서
 
